@@ -1,0 +1,36 @@
+---
+---
+<div class="container">
+    <div class="hero-left">
+        <h1>Start Here!</h1>
+        <p>This is a starting point for Penson Digital</p>
+    </div>
+    <div class="hero-right">
+
+    </div>
+</div>
+
+<style>
+    .hero-left{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        min-height: 1dvh;
+        background-color: whitesmoke;
+        padding: 1em;
+    }
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    max-width: var(--container-max-width);
+    margin: 0 auto;
+    padding: 1em 0;
+
+    @media (max-width:768px){
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>

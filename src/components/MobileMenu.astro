@@ -1,0 +1,99 @@
+---
+
+---
+<div>
+<input type="checkbox" id="menu-active">
+ <label for="menu-active" class="open-menu-button" aria-label="Open menu">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-menu-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M4 6l16 0" /><path d="M4 12l16 0" /><path d="M4 18l16 0" /></svg>
+ </label>
+
+ <label id="overlay" for="menu-active"></label>
+
+<div class="menu">
+    <div class="menu-header">
+        <slot name="menu-header"></slot>
+        <label for="menu-active" class="close-menu-button" aria-label="Close menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-x"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M18 6l-12 12" /><path d="M6 6l12 12" /></svg>
+        </label>
+    </div>
+    <div class="menu-content">
+        <slot name="menu-content"></slot>
+    </div>
+    <div class="menu-footer">
+        <slot name="menu-footer"></slot>
+    </div>
+</div>
+</div>
+
+
+<style>
+
+#menu-active{
+    display: none;
+}
+
+#overlay{
+    background: none;
+    transition: 0.5s ease-in-out;
+}
+
+#menu-active:checked ~ #overlay{
+    background: none;
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    background: rgba(0, 0, 0, 0.4);
+
+}
+
+.menu{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        z-index: 1000;
+        min-width: 340px;
+        min-height: 100dvh;
+        background-color: #fafafa;
+        box-shadow: -5px 0 5px rgba(0, 0, 0, 0.25);
+        transition: 0.5s ease-in-out;
+        padding: 1em;
+    
+    }
+
+#menu-active:checked ~ .menu{
+right: 0
+}
+
+.menu-header{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    place-items: center;
+    padding-bottom: 1em;
+    border-bottom: solid 2px oklch(0.9 0 261);
+}
+
+.menu-footer{
+    display: flex;
+    margin-top: auto;
+    padding: 1em 0em;
+    width: 100%;
+}
+
+.menu-content {
+    padding: 1em 0;
+}
+
+@media (min-width: 768px) {
+ *{
+    display: none;
+ } 
+}
+</style>

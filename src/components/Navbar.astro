@@ -1,0 +1,101 @@
+---
+import MobileMenu from "./MobileMenu.astro"
+---
+<nav>
+    <div class="nav-wrapper">
+        <!--Desktop Nav -->
+        <div class="logo">
+            <a href="/">Penson Digital</a>
+        </div>
+        <ul class="desktop">
+            <li><a href="/about">About</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/industries">Industries</a></li>
+            <li><a class="CTA" href="/contact">Get Started</a></li>
+        </ul>
+        <MobileMenu>
+            <div class="menu-header" slot="menu-header">
+                <a href="/">Penson Digital</a>
+            </div>
+            <div class="menu-content" slot="menu-content">
+                <ul>
+                    <li><a href="/about">About</a></li>
+                    <li><a href="/pricing">Pricing</a></li>
+                    <li><a href="/industries">Industries</a></li>
+                    <li><a class="CTA" href="/contact">Get Started</a></li>
+                </ul>
+                
+            </div>
+            <div class="menu-footer" slot="menu-footer">
+                <a href="/">Penson Digital</a>
+            </div>
+        </MobileMenu>
+    </div>
+</nav>
+
+<style>
+nav{
+    display: block;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background-color: var(--background-secondary);
+
+}
+
+.nav-wrapper{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    place-items: center;
+    height: 4em;
+    width: 100%;
+    max-width: var(--container-max-width);
+    margin: 0 auto;
+    padding: 0 1em;
+    background-color: var(--background-secondary);
+}
+
+
+ul{
+    list-style: none;
+}
+
+
+
+ul.desktop{
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+}
+
+li{
+    font-family: var(--font-text);
+}
+
+a{
+    color: var(--font-primary);
+    text-decoration: none;
+}
+
+a:hover{
+    color: var(--font-primary-hover);
+}
+
+.menu-content > ul{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .desktop{
+    display: none;
+  }
+
+  ul.desktop{
+    display: none;
+  }
+}
+</style>

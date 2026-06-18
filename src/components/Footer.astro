@@ -1,0 +1,115 @@
+---
+
+---
+<footer>
+    <div class="footer-container">
+        <div class="footer-contact">
+            <h2>Penson Digital</h2>
+            <a href="mailto:luke@pensondigital.co.uk">luke@pensondigital.co.uk</a>
+        </div>
+        <div class="footer-links">
+            <ul>
+               <li><a href="#">Website link</a></li>
+               <li><a href="#">Website link</a></li>
+               <li><a href="#">Website link</a></li>
+               <li><a href="#">Website link</a></li> 
+            </ul>
+            <ul>
+               <li><a href="#">Website link</a></li>
+               <li><a href="#">Website link</a></li>
+               <li><a href="#">Website link</a></li>
+               <li><a href="#">Website link</a></li> 
+            </ul>
+        </div>
+        <hr></hr>
+        <p class="bottom-text">&#169 Luke Penson 2026. All Rights Reserved.</p>
+        
+    </div>
+</footer>
+
+<style>
+
+footer{
+background-color: var( --background-secondary);
+color: var(--font-primary);
+}
+
+
+hr{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    height: 2px;
+}
+
+.footer-container{
+
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    padding: 1em;
+    background-color: var( --background-secondary);
+    margin-left: auto;
+    margin-right: auto;
+    max-width: var(--container-max-width);
+    min-height: 16em;
+
+    h2{
+        font-size: 2rem;
+    }
+
+    @media (max-width: 768px){
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+    }
+
+}
+
+.footer-contact{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    gap: 0.5em;
+    padding-top: 2em;
+
+    a{
+        text-decoration: none;
+        color: black;
+    }
+}
+
+.footer-links{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: end;
+    gap: 2em;
+
+    ul{
+        list-style: none;
+        margin: 1em 2em;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5em;
+
+        a{
+            text-decoration: none;
+            color: black;
+        }
+    }
+    @media (max-width: 768px){
+        justify-content: start;
+
+        ul{
+            margin: 1em 0;
+        }
+    }
+
+}
+
+.bottom-text{
+    margin: 0 auto;
+    font-size: 1rem;
+}
+
+</style>

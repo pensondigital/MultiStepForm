@@ -1,0 +1,45 @@
+:root{
+    --brand-primary: #218358;
+    --brand-accent: #F3FB00;
+    --background-primary: #FAFAFA;
+    --background-secondary: #F4FBF6;
+    --background-tertiary: #F7FEE7;
+    --font-primary:#193B2D;
+    --font-primary-hover: #29634B;
+    --container-width-num: 90;
+    --container-max-width: calc(var(--container-width-num) * 1em)
+    
+}
+
+*, *::before, *::after{
+    box-sizing: border-box;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family: var(--font-display);
+}
+
+p, li, a{
+    font-family: var(--font-text);
+}
+
+
+img, picture, svg, video{
+    display: block;
+    max-width: 100%;
+}
+
+input, textarea, button, select{
+    font: inherit;
+}
+
+body{
+    min-block-size: 100svh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}

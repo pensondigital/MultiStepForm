@@ -1,0 +1,72 @@
+---
+import { Font } from "astro:assets";
+import SEO from "../components/SEO.astro"
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/Footer.astro";
+import "../styles/global.css";
+const {
+	pageTitle = "Penson Digital Template",
+	pageDescription = " This is a tempalte for freelance web development in Welwyn Garden City.",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<!--favicon.io -->
+		<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+		<link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+		<link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+		<link rel="icon" type="image/x-icon" href="/favicon/favicon.ico">
+		<link rel="manifest" href="/favicon/site.webmanifest">
+		<SEO/>
+		<!--Title + Description -->
+		<meta name="generator" content={Astro.generator} />
+		<meta name="description" content={pageDescription} />
+		<title>{pageTitle}</title>
+		<!-- Fonts -->
+		<Font cssVariable="--font-display" preload/>
+		<Font cssVariable="--font-text" preload/>
+	</head>
+	<body>
+		<Navbar/>
+		<slot />
+	</body>
+	<Footer></Footer>
+</html>
+
+<style>
+
+:root{
+    --background: var(--color-sky-100);
+    --brand-yellow: var(--color-yellow-300);
+    --brand-green: oklch(50.8% 0.118 165.612)
+}
+
+*, *::before, *::after{
+    box-sizing: border-box;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+img, picture, svg, video{
+    display: block;
+    max-width: 100%;
+}
+
+input, textarea, button, select{
+    font: inherit;
+}
+
+body{
+    min-block-size: 100svh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+</style>
