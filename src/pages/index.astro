@@ -1,11 +1,33 @@
 ---
 import Hero from '../features/routes/index/Hero.astro';
 import Layout from '../layouts/Layout.astro';
+import FormApp from '../features/form/FormApp'
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
 <Layout>
-	<Hero/>
+	<div class="container">
+		<FormApp client:load/>
+	</div>
 </Layout>
+
+<style>
+	.container{
+		margin: 0 auto;
+		width: 100%;
+		max-width: var(--container-max-width);
+		min-height: 100dvh;
+		display: flex;
+		flex-direction: column;
+		justify-content: start;
+		padding: 10em 0;
+	}
+
+	button{
+		margin: 2em auto;
+		max-width: 10em;
+
+	}
+</style>

@@ -1,0 +1,93 @@
+.form-container{
+    
+    max-width: 50em;
+    min-width: 25em;
+    background-color: #F4FBF6;
+    border: 1px grey solid;
+    margin: 0 auto;
+    min-height: 30em;
+    padding: 1.5em;
+    border-radius: 2em;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    gap: 1em;
+}
+
+.step-wrapper{
+    position: absolute;
+    top: 1.5em;
+    right: 1.5em;
+    font-size: 1.5em;
+    font-weight: 600;
+
+}
+
+.button-container{
+    width: 100%;
+    min-height: 1em;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 1em;
+}
+
+button{
+    padding: 0.25em 0.5em;
+    font-family: Inter;
+    background-color: #218358;
+    border: 1px white solid;
+    color: #F4FBF6;
+    border-radius: 0.5em;
+
+    
+}
+
+button:hover{
+        background-color: #F3FB00;
+        color: black;
+        cursor: pointer;
+    }
+
+
+.form-step-wrapper{
+    display: flex;
+    flex-direction: column;
+    padding-right: 5em;
+    font-family: 'Space Grotesk';
+    gap: 0.2em;
+}
+
+label{
+    margin-top: 0.5em;
+    font-size: 1.5em;
+    font-weight: 500;
+}
+
+input{
+    max-width: 25em;
+    padding: 0.2em;
+    border-radius: 0.25em;
+    border: 1px solid grey;
+}
+
+.property-radio{
+    list-style: none;
+
+    label{
+        padding: 0.25em;
+    }
+   
+}
+
+fieldset{
+    margin: 0.5em 0;
+}
